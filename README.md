@@ -203,7 +203,7 @@ Artificial Intelligence & Machine Learning Engineer
 
 ---
 # Live demo
-
+https://sdg-tracker-mtoto9aat7qfkfsugphyms.streamlit.app/
 
 
 # 📜 License
