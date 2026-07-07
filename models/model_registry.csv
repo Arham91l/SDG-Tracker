@@ -1,0 +1,18 @@
+indicator,tier,order,n_years_trained,last_year,filepath
+safe_drinking_water,Reliable,"(1, 2, 1)",15,2024,saved_models/safe_drinking_water_arima.pkl
+ncd_mortality_3070,Reliable,"(0, 1, 0)",22,2021,saved_models/ncd_mortality_3070_arima.pkl
+child_mortality_owid,Reliable,"(0, 1, 0)",34,2023,saved_models/child_mortality_owid_arima.pkl
+maternal_mortality_ratio,Reliable,"(0, 1, 0)",34,2023,saved_models/maternal_mortality_ratio_arima.pkl
+electricity_access,Moderate — report with caveat,"(0, 1, 0)",14,2023,saved_models/electricity_access_arima.pkl
+women_parliament_seats,Reliable,"(1, 1, 0)",16,2025,saved_models/women_parliament_seats_arima.pkl
+municipal_waste_recycling_rate,Reliable,"(0, 1, 1)",26,2015,saved_models/municipal_waste_recycling_rate_arima.pkl
+physicians_density,Reliable,"(0, 1, 0)",24,2023,saved_models/physicians_density_arima.pkl
+internet_users_pct,Moderate — report with caveat,"(0, 1, 0)",16,2025,saved_models/internet_users_pct_arima.pkl
+forest_area_pct,Reliable,"(2, 1, 0)",14,2023,saved_models/forest_area_pct_arima.pkl
+marine_protected_areas_pct,Reliable,"(0, 1, 0)",13,2025,saved_models/marine_protected_areas_pct_arima.pkl
+adult_literacy_owid,Moderate — report with caveat,"(0, 1, 1)",34,2023,saved_models/adult_literacy_owid_arima.pkl
+life_expectancy_who,Moderate — report with caveat,"(0, 2, 0)",22,2021,saved_models/life_expectancy_who_arima.pkl
+healthy_life_expectancy,Moderate — report with caveat,"(0, 2, 0)",22,2021,saved_models/healthy_life_expectancy_arima.pkl
+co2_per_capita_owid,Moderate — report with caveat,"(0, 0, 2)",35,2024,saved_models/co2_per_capita_owid_arima.pkl
+homicide_rate,Moderate — report with caveat,"(1, 0, 0)",14,2023,saved_models/homicide_rate_arima.pkl
+net_oda_received_pct_gni,Moderate — report with caveat,"(0, 0, 0)",14,2023,saved_models/net_oda_received_pct_gni_arima.pkl
